@@ -1,0 +1,55 @@
+{
+ "id": "N450",
+ "tipo": "ley_nacional",
+ "titulo": "Ley de ficha limpia para candidaturas a cargos electivos nacionales",
+ "sumilla": "Impide ser precandidato o candidato a un cargo electivo nacional a quien tenga una condena por delito doloso confirmada en segunda instancia antes del 31 de diciembre del año anterior a la elección, aunque no esté firme y mientras no sea revocada; crea un registro público en la Cámara Nacional Electoral al que los tribunales comunican cada condena y obliga a la justicia electoral a rechazar esas candidaturas.",
+ "cuando": "Semana 1, junto con «Ley de Boleta Única, PASO, candidaturas y financiamiento a la vista». Si antes del 10/12/2027 la reforma electoral que el Senado aprobó el 26/11/2026 sanciona una regla equivalente, el proyecto no se envía y la regla se lleva a las provincias por el acuerdo federal.",
+ "cuando_breve": "Semana 1",
+ "tramite": "Mayoría absoluta de la totalidad de los miembros de cada Cámara (art. 77 CN, régimen electoral y de partidos); cámara de origen indistinta.",
+ "motivos": "Quien aspira a representar a la ciudadanía tiene que poder mostrar una conducta compatible con la confianza que pide. Hoy la ley solo impide ser candidato a quien tiene una condena firme, y en las causas más graves la condena tarda años en quedar firme mientras se suceden los recursos. En mayo de 2025 un proyecto de ficha limpia no alcanzó en el Senado la mayoría necesaria; en 2026 el Poder Ejecutivo incluyó la regla en su proyecto de reforma electoral, que el Senado aprobó el 26 de noviembre de 2026. El presente proyecto establece que no puede ser precandidato ni candidato a un cargo electivo nacional quien tenga una condena por delito doloso confirmada por un tribunal de segunda instancia antes del 31 de diciembre del año anterior a la elección, aunque no esté firme, mientras no sea revocada. La fecha de corte da certeza a los partidos y evita que una sentencia dictada en plena campaña altere la oferta electoral. Un registro público en la Cámara Nacional Electoral, alimentado por los tribunales, permite controlar cada candidatura. Por tratarse de materia electoral, requiere la mayoría del artículo 77 de la Constitución Nacional.",
+ "visto": "",
+ "considerando": [],
+ "formula": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc., sancionan con fuerza de Ley:",
+ "capitulos": [
+  {
+   "titulo": "",
+   "articulos": [
+    {
+     "n": 1,
+     "epigrafe": "Objeto",
+     "texto": "La presente ley establece un impedimento para ser precandidato o candidato a cargos públicos electivos nacionales fundado en condenas por delitos dolosos confirmadas en segunda instancia, y crea un registro público para su control."
+    },
+    {
+     "n": 2,
+     "epigrafe": "Impedimento",
+     "texto": "Incorpórase como inciso al artículo 33 de la Ley Orgánica de los Partidos Políticos N° 23.298 el siguiente: «Las personas condenadas por delito doloso, cuando la sentencia condenatoria haya sido confirmada por un tribunal de segunda instancia antes del 31 de diciembre del año anterior al de la elección, aunque no se encuentre firme. El impedimento cesa si la condena es revocada.»"
+    },
+    {
+     "n": 3,
+     "epigrafe": "Registro público",
+     "texto": "Créase en el ámbito de la Cámara Nacional Electoral el Registro Público de Impedimentos para Candidaturas. Los tribunales nacionales, federales y provinciales comunican al Registro, dentro de los cinco (5) días hábiles, toda sentencia que confirme en segunda instancia una condena por delito doloso y toda sentencia que la revoque. El Registro es de consulta pública y gratuita en línea, y solo contiene el nombre, el documento, el tribunal, la fecha y el delito por el que se dictó la condena."
+    },
+    {
+     "n": 4,
+     "epigrafe": "Control de las candidaturas",
+     "texto": "Las agrupaciones políticas declaran, al solicitar la oficialización de las listas, que ninguno de sus precandidatos o candidatos se encuentra alcanzado por el impedimento. La Justicia Nacional Electoral consulta el Registro y rechaza la oficialización de quien esté alcanzado; la agrupación puede reemplazarlo conforme a las reglas de reemplazo vigentes."
+    },
+    {
+     "n": 5,
+     "epigrafe": "Primera aplicación",
+     "texto": "La presente ley se aplica conforme a la cláusula de estabilidad del artículo 168 bis del Código Electoral Nacional, a partir de la primera elección nacional que se celebre una vez transcurridos doce (12) meses desde su sanción."
+    },
+    {
+     "n": 6,
+     "epigrafe": "Comunicación",
+     "texto": "Comuníquese al Poder Ejecutivo nacional."
+    }
+   ]
+  }
+ ],
+ "modifica": [
+  "Ley 23.298, art. 33 (incorpora inciso: condena por delito doloso confirmada en segunda instancia)"
+ ],
+ "deroga": [],
+ "variantes": null
+}
