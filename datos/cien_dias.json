@@ -75,8 +75,8 @@
     },
     {
      "tipo": "ley",
-     "titulo": "Paquete electoral: Boleta Única, PASO y financiamiento a la vista",
-     "detalle": "Ratifica la Boleta Única y las PASO con cláusula de estabilidad de doce meses, publica cada aporte de campaña en 72 horas, incluidos los aportes en especie y las cenas de recaudación, exige cuenta única sin efectivo, fija el tope de gastos según el costo real auditado y crea un cuerpo de auditores en la Cámara Nacional Electoral y obliga al funcionario electo que se postula a otro cargo a dejar el cargo y el sueldo. Debe sancionarse al menos un año antes de las elecciones del año 2.",
+     "titulo": "Paquete electoral: Boleta Única, PASO, ficha limpia y financiamiento a la vista",
+     "detalle": "Ratifica la Boleta Única y las PASO, que vuelven en 2029, con cláusula de estabilidad de doce meses, publica cada aporte de campaña en 72 horas, incluidos los aportes en especie y las cenas de recaudación, exige cuenta única sin efectivo, fija el tope de gastos según el costo real auditado y crea un cuerpo de auditores en la Cámara Nacional Electoral obliga al funcionario electo que se postula a otro cargo a dejar el cargo y el sueldo, e impide ser candidato a quien tenga una condena por delito doloso confirmada en segunda instancia (si la reforma electoral en trámite no la sancionó antes). Debe sancionarse al menos un año antes de las elecciones del año 2.",
      "props": [
       96,
       97,
@@ -558,7 +558,7 @@
     {
      "tipo": "ley",
      "titulo": "Carrera del equipo de salud y apuestas online",
-     "detalle": "Ley de carrera del equipo de salud acordada en el Consejo Federal de Salud y ley de apuestas online con verificación de edad, autoexclusión nacional y límites de depósito. Se publica la evaluación sanitaria independiente de las sustancias, previa a la consulta sobre la reforma de drogas.",
+     "detalle": "Ley de carrera del equipo de salud acordada en el Consejo Federal de Salud y aplicación de la ley de prevención de la ludopatía sancionada el 26/11/2026 (verificación de edad, autoexclusión nacional y límites). Se publica la evaluación sanitaria independiente de las sustancias, previa a la consulta sobre la reforma de drogas.",
      "props": [
       80,
       81
@@ -703,7 +703,7 @@
   "Propuestas 36 y 37: hitos fijados 'en 2027' (Gasoducto Regional Centro II, regreso de Atucha I, RA-10) caen en los 21 días de 2027 del mandato o dependen del gobierno saliente. Se incluyeron como ítem de verificación; quizá convenga redactarlos como 'si no se completaron'.",
   "Propuesta 50: el Régimen de Incentivo a la Formalización Laboral admite altas hasta el 30/04/2027, antes del mandato; hacerlo 'permanente' implica reabrirlo. Lo mismo con la ventana del RIGI (propuesta 21, vence en julio de 2027), que la propuesta ya resuelve con una nueva ventana.",
   "Propuesta 62: el reemplazo del Decreto 934/2025 por la regla de 'ningún ingreso sin concurso' figura entre los pasos de una propuesta cuyo instrumento es ley. Se adelantó como decreto porque modifica un decreto; si se prefiere que vaya solo por ley, pasarlo al proyecto de empleo público.",
-  "Propuesta 8: el contenido de la ley sobre el BCRA depende de que se haya sancionado o no la reforma de la Carta Orgánica que estaba en trámite en octubre de 2026.",
+  "Propuesta 8: la reforma de la Carta Orgánica se sancionó el 26/11/2026 (mandato único, fin de los adelantos transitorios y utilidades solo realizadas); la ley del programa sobre el BCRA debe ajustarse al texto promulgado para no repetir esos artículos.",
   "Orden de dependencias: la ley de minería (38) se envía después de la mesa con las provincias mineras, y la del registro patrimonial (16) debería aprobar un acuerdo del Consejo Federal del Catastro que quizá no esté cerrado a los 60 días. Si el acuerdo se demora, conviene mover el envío de la 16 a los días 61-100 o más adelante.",
   "Medidas del año 1 sin fecha que quedaron fuera de los 100 días porque nada obliga a adelantarlas: Lista Nacional de Excepciones al AEC (24), simplificación cambiaria para exportadores de servicios (25), normas de la CNV (29), contratos de gas (32), registro de oferta local (22), mapa de cobertura de internet (44), tablero judicial (62, que corresponde al Poder Judicial), cobertura de las vacantes de la Corte (63), aislamiento de líderes criminales (69), protocolos y cámaras policiales (70), registro nominal de primera infancia (75), normalización del PAMI, convenios SAMIC y relevamiento de hospitales (79), estrategia de política exterior (84), comisión binacional con Brasil (86), migraciones (92) y resoluciones de la IGJ, la UIF y tarifa social para clubes (100).",
   "Leyes sin fase clara, que no se incluyeron: uso de la fuerza (70; plazos solo para protocolos), migraciones (92), garantías de tiempos de atención (79; registro y plazos en la Fase II), fondo de Servicio Universal (44) y sociedad de fosfatados (32). Conviene precisar en cada una si la ley es de la Fase I o de la II.",

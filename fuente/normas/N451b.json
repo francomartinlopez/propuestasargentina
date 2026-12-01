@@ -1,0 +1,38 @@
+{
+ "id": "N451b",
+ "tipo": "ley_aprobatoria",
+ "titulo": "Ley aprobatoria del Tratado entre la República Argentina y la República de Chile de Integración Energética y Salida de los Hidrocarburos al Océano Pacífico",
+ "sumilla": "Aprueba el tratado redactado en «Tratado entre la República Argentina y la República de Chile de integración energética y salida de los hidrocarburos al océano Pacífico» (art. 75 inc. 22 CN) y fija la fuente de sus gastos, sin autorizar gasto adicional.",
+ "cuando": "Después de la firma del instrumento (Negociación de Estado a Estado desde la Fase I; firma y aprobación por ambos Congresos en la Fase II (propuesta 38))",
+ "cuando_breve": "Después de la firma del instrumento",
+ "tramite": "Aprobación por ley del Congreso (art. 75 inc. 22 CN); mayoría simple; cámara de origen indistinta.",
+ "motivos": "El presente proyecto somete a la aprobación del Honorable Congreso de la Nación el Tratado entre la República Argentina y la República de Chile de Integración Energética y Salida de los Hidrocarburos al Océano Pacífico. Da estabilidad de largo plazo al transporte, el tránsito y la exportación de petróleo y gas por Chile hacia el Pacífico, con contratos sobre los excedentes del abastecimiento interno y sin comprometer fondos públicos. Conforme al artículo 75, inciso 22, de la Constitución Nacional, corresponde al Congreso aprobar o desechar los tratados concluidos con las demás naciones, y esa aprobación es condición para que el Poder Ejecutivo nacional pueda ratificarlo en ejercicio del artículo 99, inciso 11. El proyecto aprueba el texto sin reservas y precisa cómo se atienden los compromisos que asume la República Argentina, sin autorizar gasto adicional. El texto completo del Tratado se acompaña como anexo.",
+ "visto": null,
+ "considerando": null,
+ "formula": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc., sancionan con fuerza de Ley:",
+ "capitulos": [
+  {
+   "titulo": "",
+   "articulos": [
+    {
+     "n": 1,
+     "epigrafe": "Aprobación",
+     "texto": "Apruébase el Tratado entre la República Argentina y la República de Chile de Integración Energética y Salida de los Hidrocarburos al Océano Pacífico, suscripto en […] el […], cuya copia autenticada forma parte de la presente ley como Anexo."
+    },
+    {
+     "n": 2,
+     "epigrafe": "Fuente de los gastos",
+     "texto": "El Tratado no compromete aportes ni garantías del Tesoro nacional. Los gastos que demande la participación argentina en la Comisión de Integración Energética y en el estudio conjunto se atienden con los créditos vigentes de los organismos competentes en energía y relaciones exteriores, sin aumento del gasto total."
+    },
+    {
+     "n": 3,
+     "epigrafe": "",
+     "texto": "Comuníquese al Poder Ejecutivo nacional."
+    }
+   ]
+  }
+ ],
+ "modifica": [],
+ "deroga": [],
+ "variantes": null
+}

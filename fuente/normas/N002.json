@@ -3,19 +3,19 @@
  "tipo": "resolucion",
  "titulo": "Comunicación del Banco Central de la República Argentina: medición y publicación mensual del tope a la expansión de la base monetaria y cronogramas de eliminación de adelantos transitorios y de transferencias de utilidades no realizadas",
  "sumilla": "Ejecuta la reforma de la Carta Orgánica: fija la metodología de la base monetaria amplia, la publicación del tope de cada ejercicio, el informe mensual de la emisión acumulada contra el tope y el informe anual al Congreso, y aprueba los cronogramas de cancelación de los adelantos transitorios pendientes y de las transferencias de utilidades no realizadas.",
- "cuando": "Fase I: dentro de los 60 días de la entrada en vigencia de la ley «Ley de reforma de la Carta Orgánica del Banco Central de la República Argentina: tope anual a la emisión, mandatos escalonados y rendición de cuentas» (arts. 9 y 11 de esa ley); la primera publicación del tope, antes del inicio del primer ejercicio en que rige el nuevo art. 20.",
+ "cuando": "Fase I: dentro de los 60 días de la entrada en vigencia de la ley «Ley complementaria de la Carta Orgánica del Banco Central de la República Argentina: tope anual a la emisión, mandatos escalonados y rendición de cuentas» (arts. 7 y 9 de esa ley); la primera publicación del tope, antes del inicio del primer ejercicio en que rige el nuevo art. 20.",
  "cuando_breve": "Fase I",
  "tramite": "No aplica: resolución del Directorio del BCRA difundida por Comunicación «A» y publicada en el Boletín Oficial.",
  "motivos": "",
- "visto": "La Carta Orgánica del Banco Central de la República Argentina aprobada por la Ley N° 24.144 y sus modificatorias, en particular sus artículos 10, inciso i), 20 y 38 en el texto establecido por la Ley N° [—] de reforma de la Carta Orgánica (en adelante, «la Ley»), los artículos 8°, 9° y 11 de la Ley, y",
+ "visto": "La Carta Orgánica del Banco Central de la República Argentina aprobada por la Ley N° 24.144 y sus modificatorias, en particular sus artículos 10, inciso i), y 38 en el texto establecido por la Ley N° [—] de reforma de la Carta Orgánica sancionada el 26 de noviembre de 2026, y su artículo 20 en el texto incorporado por la Ley N° [—] complementaria de la Carta Orgánica (en adelante, «la Ley»), los artículos 6°, 7° y 9° de la Ley, y",
  "considerando": [
-  "Que la Ley sustituyó el artículo 20 de la Carta Orgánica y fijó un tope anual a la variación de la base monetaria amplia, medido entre el último día hábil de diciembre de un año y el del año siguiente, igual a la suma de la meta de inflación y del crecimiento real previsto del producto, con un máximo legal decreciente.",
+  "Que la Ley incorporó a la Carta Orgánica, en el lugar del artículo 20 derogado por la reforma sancionada el 26 de noviembre de 2026, un artículo que fija un tope anual a la variación de la base monetaria amplia, medido entre el último día hábil de diciembre de un año y el del año siguiente, igual a la suma de la meta de inflación y del crecimiento real previsto del producto, con un máximo legal decreciente.",
   "Que el mismo artículo obliga al Banco a publicar la metodología de medición, que no puede modificarse durante el ejercicio en curso, a informar cada mes la variación acumulada de la base monetaria amplia en relación con el tope y a remitir al Honorable Congreso de la Nación un informe anual de cumplimiento.",
-  "Que el artículo 9° de la Ley ordena publicar, dentro de los sesenta (60) días de su entrada en vigencia, un cronograma de eliminación de los adelantos transitorios pendientes de cancelación y de las transferencias al Gobierno nacional de utilidades no realizadas pendientes, y el artículo 11 encomienda al Banco dictar las normas necesarias para su ejecución en el mismo plazo.",
-  "Que el artículo 38 de la Carta Orgánica, en el texto de la Ley, dispone que los resultados no realizados se imputan a una reserva especial y no pueden distribuirse ni transferirse mientras no se realicen.",
+  "Que el artículo 7° de la Ley ordena publicar, dentro de los sesenta (60) días de su entrada en vigencia, un cronograma de cancelación de los adelantos transitorios pendientes de cancelación y de las transferencias al Gobierno nacional de utilidades no realizadas pendientes, y el artículo 9° encomienda al Banco dictar las normas necesarias para su ejecución en el mismo plazo.",
+  "Que el artículo 38 de la Carta Orgánica, en el texto establecido por la reforma sancionada el 26 de noviembre de 2026, solo permite distribuir utilidades realizadas y líquidas y destina los resultados no realizados por diferencias de cotización a capital o a una reserva especial, que no pueden transferirse mientras no se realicen.",
   "Que la publicación periódica, completa y en formato abierto de estos datos es condición de la credibilidad del ancla monetaria y permite el control del Congreso y de la ciudadanía.",
   "Que han tomado intervención las áreas técnicas y jurídicas competentes.",
-  "Que la presente se dicta en uso de las facultades conferidas por el artículo 11 de la Ley y por la Carta Orgánica."
+  "Que la presente se dicta en uso de las facultades conferidas por el artículo 9° de la Ley y por la Carta Orgánica."
  ],
  "formula": "COMUNICACIÓN «A» [N°] – [fecha]\nAL PÚBLICO EN GENERAL, A LAS ENTIDADES FINANCIERAS Y AL GOBIERNO NACIONAL\nRef.: Tope anual a la expansión de la base monetaria amplia. Publicación y cronogramas.\nNos dirigimos a ustedes para comunicarles que el Directorio de esta Institución adoptó la siguiente resolución:",
  "capitulos": [
@@ -25,7 +25,7 @@
     {
      "n": 1,
      "epigrafe": "Punto 1 – Objeto",
-     "texto": "Establecer las normas de ejecución del artículo 20 de la Carta Orgánica, en el texto establecido por la Ley, y de los artículos 8°, 9° y 11 de la Ley."
+     "texto": "Establecer las normas de ejecución del artículo 20 de la Carta Orgánica, en el texto incorporado por la Ley, y de los artículos 6°, 7° y 9° de la Ley."
     },
     {
      "n": 2,
@@ -40,7 +40,7 @@
     {
      "n": 4,
      "epigrafe": "Punto 4 – Tope del ejercicio",
-     "texto": "Publicar, antes del inicio de cada ejercicio, la meta de inflación del año, el crecimiento real previsto del producto interno bruto, su suma y el tope resultante, que será el menor entre esa suma y el porcentaje máximo que fija el artículo 20 de la Carta Orgánica para ese ejercicio. El tope se expresará como porcentaje y como monto en pesos sobre el saldo de la base monetaria amplia del último día hábil de diciembre anterior. El primer ejercicio completo de vigencia del artículo 20 es el que comienza el 1° de enero siguiente a la publicación de la Ley, conforme a su artículo 10."
+     "texto": "Publicar, antes del inicio de cada ejercicio, la meta de inflación del año, el crecimiento real previsto del producto interno bruto, su suma y el tope resultante, que será el menor entre esa suma y el porcentaje máximo que fija el artículo 20 de la Carta Orgánica para ese ejercicio. El tope se expresará como porcentaje y como monto en pesos sobre el saldo de la base monetaria amplia del último día hábil de diciembre anterior. El primer ejercicio completo de vigencia del artículo 20 es el que comienza el 1° de enero siguiente a la publicación de la Ley, conforme a su artículo 8°."
     },
     {
      "n": 5,
@@ -70,12 +70,12 @@
     {
      "n": 9,
      "epigrafe": "Punto 9 – Cronograma",
-     "texto": "Aprobar el cronograma de eliminación que como Anexo I forma parte de la presente. Conforme a ese cronograma: a) cada adelanto se cancelará a su vencimiento; b) solo podrá renovarse por un monto menor al que vence, de modo que el saldo total disminuya en cada trimestre calendario en partes iguales; c) el saldo quedará cancelado en su totalidad, a más tardar, el último día hábil del primer ejercicio completo de vigencia del artículo 20 de la Carta Orgánica. No se otorgarán nuevos adelantos transitorios, conforme al artículo 10 de la Ley."
+     "texto": "Aprobar el cronograma de cancelación que como Anexo I forma parte de la presente, conforme al cual: a) se aplican a la cancelación de los adelantos pendientes los resultados que destina a ese fin la reforma de la Carta Orgánica sancionada el 26 de noviembre de 2026, además de los pagos del Gobierno nacional; b) el saldo total disminuye en cada trimestre calendario, con metas trimestrales publicadas; c) la meta es cancelar el saldo en su totalidad, a más tardar, el último día hábil del primer ejercicio completo de vigencia del artículo 20 de la Carta Orgánica, y todo desvío se explica en el informe mensual. No se otorgan nuevos adelantos transitorios, conforme a la reforma de la Carta Orgánica."
     },
     {
      "n": 10,
      "epigrafe": "Punto 10 – Imputación al tope",
-     "texto": "Computar las renovaciones de adelantos transitorios previstas en el punto anterior dentro de la expansión neta sujeta al tope, en los términos del primer párrafo del artículo 20 de la Carta Orgánica."
+     "texto": "Computar dentro de la expansión neta sujeta al tope, en los términos del primer párrafo del artículo 20 de la Carta Orgánica, toda operación con el Gobierno nacional vinculada a los adelantos pendientes que aumente la base monetaria amplia."
     }
    ]
   },
@@ -100,7 +100,7 @@
     {
      "n": 13,
      "epigrafe": "Punto 13 – Cronograma de mandatos del directorio",
-     "texto": "Publicar en el mismo acto el cronograma de vencimiento de los mandatos de los integrantes del directorio previsto en el artículo 8° de la Ley."
+     "texto": "Publicar en el mismo acto el cronograma de vencimiento de los mandatos de los integrantes del directorio previsto en el artículo 6° de la Ley."
     },
     {
      "n": 14,
@@ -110,14 +110,14 @@
     {
      "n": 15,
      "epigrafe": "Punto 15 – Vigencia y publicación",
-     "texto": "La presente entra en vigencia el día de su publicación en el Boletín Oficial. Los puntos 2 a 7 se aplican desde el primer ejercicio completo de vigencia del artículo 20 de la Carta Orgánica; la primera nota metodológica y el primer tope se publicarán antes del inicio de ese ejercicio. Publíquese en el Boletín Oficial y en el sitio oficial del Banco.\nSaludamos a ustedes atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\n[Gerente General] – [Presidente]\nANEXO I: Cronograma de eliminación de los adelantos transitorios (saldo inicial, vencimientos y montos máximos de renovación por trimestre). ANEXO II: Transferencias de utilidades pendientes (parte realizada y fechas de transferencia; parte no realizada imputada a la reserva especial)."
+     "texto": "La presente entra en vigencia el día de su publicación en el Boletín Oficial. Los puntos 2 a 7 se aplican desde el primer ejercicio completo de vigencia del artículo 20 de la Carta Orgánica; la primera nota metodológica y el primer tope se publicarán antes del inicio de ese ejercicio. Publíquese en el Boletín Oficial y en el sitio oficial del Banco.\nSaludamos a ustedes atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\n[Gerente General] – [Presidente]\nANEXO I: Cronograma de cancelación de los adelantos transitorios (saldo inicial, vencimientos, resultados aplicados y metas por trimestre). ANEXO II: Transferencias de utilidades pendientes (parte realizada y fechas de transferencia; parte no realizada imputada a la reserva especial)."
     }
    ]
   }
  ],
  "modifica": [
-  "Carta Orgánica del BCRA (Ley 24.144), art. 20 en el texto de la ley «Ley de reforma de la Carta Orgánica del Banco Central de la República Argentina: tope anual a la emisión, mandatos escalonados y rendición de cuentas»: reglamenta (metodología, tope y publicación)",
-  "Ley «Ley de reforma de la Carta Orgánica del Banco Central de la República Argentina: tope anual a la emisión, mandatos escalonados y rendición de cuentas», arts. 8, 9 y 11: ejecuta"
+  "Carta Orgánica del BCRA (Ley 24.144), art. 20 incorporado por la ley «Ley complementaria de la Carta Orgánica del Banco Central de la República Argentina: tope anual a la emisión, mandatos escalonados y rendición de cuentas»: reglamenta (metodología, tope y publicación)",
+  "Ley «Ley complementaria de la Carta Orgánica del Banco Central de la República Argentina: tope anual a la emisión, mandatos escalonados y rendición de cuentas», arts. 6, 7 y 9: ejecuta"
  ],
  "deroga": [],
  "variantes": null

@@ -65,7 +65,8 @@ def energia():
         for li in o.get('lineas', []):
             dd = 'M' + 'L'.join(pt(q) for q in li)
             c.append(f'<path class="hit" d="{dd}"/>')
-            if g == 'gas': c.append(f'<path class="ln e-{e} gas" d="{dd}"/><path class="ln gasi" d="{dd}"/>')
+            if o.get('fluido') == 'petroleo': c.append(f'<path class="ln e-{e} pet" d="{dd}"/><path class="ln peti" d="{dd}"/>')
+            elif g == 'gas': c.append(f'<path class="ln e-{e} gas" d="{dd}"/><path class="ln gasi" d="{dd}"/>')
             else: c.append(f'<path class="ln e-{e}" d="{dd}"/>')
         if 'zona' in o:
             z = o['zona']; x, y = xy(z['centro'])

@@ -1,7 +1,7 @@
 {
  "web": "100 Propuestas",
  "version": "1.3",
- "generado": "2026-11-26T15:05:30-03:00",
+ "generado": "2026-12-01T18:14:45-03:00",
  "indicadores": [],
  "novedades": [
   {
@@ -751,8 +751,8 @@
   {
    "id": "propuesta-vender-gas-de-vaca-muerta-a-brasil",
    "fecha_dato": null,
-   "titulo": "Propuesta 38: Vender gas de Vaca Muerta a Brasil",
-   "resumen": "Una empresa de energía entre YPF y Petrobras para vender el gas de Vaca Muerta a Brasil, compartir gasoductos, plantas y transporte, y competir juntas en el mercado internacional.",
+   "titulo": "Propuesta 38: Vender gas de Vaca Muerta a Brasil y al Pacífico",
+   "resumen": "Una empresa de energía entre YPF y Petrobras para vender el gas de Vaca Muerta a Brasil, y una salida al Pacífico por Chile para llevar petróleo y gas a Asia.",
    "tipo": "otro",
    "eje": "Región y rubro",
    "alcance": {
@@ -763,8 +763,7 @@
    },
    "rubros": [
     "Energía",
-    "Construcción",
-    "Comercio y servicios"
+    "Construcción"
    ],
    "subrubros": [],
    "exposicion": [],
@@ -1863,8 +1862,8 @@
   {
    "id": "propuesta-boleta-unica-y-paso-para-quedarse",
    "fecha_dato": null,
-   "titulo": "Propuesta 96: Boleta Única y PASO, para quedarse",
-   "resumen": "Mantener la Boleta Única, que hace el voto simple y limpio, y las PASO, para que la gente y no las cúpulas elija candidatos.",
+   "titulo": "Propuesta 96: Boleta Única y PASO, de vuelta",
+   "resumen": "Mantener la Boleta Única, que hace el voto simple y limpio, y volver a las PASO en 2029, para que la gente y no las cúpulas elija candidatos.",
    "tipo": "otro",
    "eje": "Región y rubro",
    "alcance": {
@@ -1881,8 +1880,8 @@
   {
    "id": "propuesta-una-sola-reeleccion-renunciar-para-ser-candidato-y-retiro-a",
    "fecha_dato": null,
-   "titulo": "Propuesta 97: Una sola reelección, renunciar para ser candidato y retiro a los 70",
-   "resumen": "Nadie puede ser reelegido en el mismo cargo más de una vez en toda su vida, y el que tiene un cargo electivo y quiere ser candidato a otro, primero renuncia. Y en las provincias, sin ley de lemas ni colectoras.",
+   "titulo": "Propuesta 97: Una sola reelección, renunciar para ser candidato, ficha limpia y retiro a los 70",
+   "resumen": "Nadie puede ser reelegido en el mismo cargo más de una vez en toda su vida, y el que tiene un cargo electivo y quiere ser candidato a otro, primero renuncia. Quien tiene una condena por delito doloso confirmada en segunda instancia no puede ser candidato. Y en las provincias, sin ley de lemas ni colectoras.",
    "tipo": "otro",
    "eje": "Región y rubro",
    "alcance": {

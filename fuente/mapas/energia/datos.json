@@ -1,5 +1,5 @@
 {
- "_ayuda": "Datos del mapa «Red de energía» (propuesta 35). Cada obra tiene grupo (electricidad, internacional, represa, gas), estado (funciona, en_marcha, planificada, frenada, evaluar), textos de la ficha, provincias (prov, para el filtro del sitio) y su dibujo: «lineas» (listas de [longitud, latitud]) y/o «marcas» (puntos [longitud, latitud]). Ubicaciones aproximadas. Lo arma herramientas/mapas.py energia.",
+ "_ayuda": "Datos del mapa «Red de energía» (propuesta 35). Cada obra tiene grupo (electricidad, internacional, represa, gas; un oleoducto va en gas con \"fluido\": \"petroleo\"), estado (funciona, en_marcha, planificada, frenada, evaluar), textos de la ficha, provincias (prov, para el filtro del sitio) y su dibujo: «lineas» (listas de [longitud, latitud]) y/o «marcas» (puntos [longitud, latitud]). Ubicaciones aproximadas. Lo arma herramientas/mapas.py energia.",
  "proyeccion": {
   "x": [
    15.7499,
@@ -1435,7 +1435,7 @@
    "nombre": "Chile: Gasoducto del Pacífico",
    "dato": "Loma La Lata (Neuquén)–Concepción",
    "hoy": "Exporta gas de Vaca Muerta al sur de Chile ⚠.",
-   "prop": "Igual criterio: exportación firme sin quitar gas al mercado interno en invierno.",
+   "prop": "Igual criterio: exportación firme sin quitar gas al mercado interno en invierno. Se estudia ampliarlo para abastecer una planta de licuefacción en la costa chilena y vender a Asia (propuesta 38).",
    "fuente": "⚠ prensa especializada",
    "prov": [
     "Neuquén"
@@ -1450,6 +1450,106 @@
       -73.05,
       -36.82
      ]
+    ]
+   ]
+  },
+  {
+   "id": "otasa",
+   "grupo": "gas",
+   "estado": "funciona",
+   "nombre": "Chile: Oleoducto Trasandino (petróleo)",
+   "dato": "Puesto Hernández (Neuquén)–Talcahuano · hacia 110.000 barriles/día ⚠",
+   "hoy": "Rehabilitado en 2023 después de 17 años: lleva crudo de Vaca Muerta a la refinería de Hualpén y al puerto de San Vicente, en Talcahuano, y se amplía con contratos con la petrolera chilena ENAP ⚠.",
+   "prop": "Se acompaña su ampliación y se estudia con Chile un segundo ducto cordillerano para exportar a Asia por el Pacífico (propuesta 38).",
+   "fuente": "⚠ iProfesional (diciembre de 2025)",
+   "prov": [
+    "Neuquén"
+   ],
+   "lineas": [
+    [
+     [
+      -69.2,
+      -37.3
+     ],
+     [
+      -70.4,
+      -37.35
+     ],
+     [
+      -71.3,
+      -37.2
+     ],
+     [
+      -72.4,
+      -36.9
+     ],
+     [
+      -73.08,
+      -36.78
+     ]
+    ]
+   ],
+   "fluido": "petroleo"
+  },
+  {
+   "id": "otasa2",
+   "grupo": "gas",
+   "fluido": "petroleo",
+   "estado": "evaluar",
+   "nombre": "Chile: segundo oleoducto trasandino",
+   "dato": "Duplicaría la capacidad hacia el Pacífico ⚠",
+   "hoy": "Se discute en la industria; no hay proyecto presentado ⚠.",
+   "prop": "Se estudia con Chile dentro del tratado de integración energética (propuesta 38).",
+   "fuente": "⚠ iProfesional (diciembre de 2025)",
+   "prov": [
+    "Neuquén"
+   ],
+   "lineas": [
+    [
+     [
+      -69.2,
+      -37.5
+     ],
+     [
+      -70.4,
+      -37.6
+     ],
+     [
+      -71.3,
+      -37.45
+     ],
+     [
+      -72.4,
+      -37.1
+     ],
+     [
+      -73.1,
+      -36.92
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "gnl_pacifico",
+   "grupo": "gas",
+   "estado": "evaluar",
+   "nombre": "Chile: gas de Vaca Muerta licuado en el Pacífico",
+   "dato": "Quintero o Biobío ⚠",
+   "hoy": "Chile propuso en noviembre de 2026 contratos de gas de hasta 35 años y estudia exportar gas argentino licuado por sus puertos; no hay proyecto aprobado ⚠.",
+   "prop": "Tratado de energía con Chile, contratos firmes y una planta de licuefacción en la costa chilena para vender a Asia (propuesta 38).",
+   "fuente": "⚠ prensa sobre el foro Los Andes Energético (16/11/2026) y la agenda bilateral de energía (18/8/2026)",
+   "prov": [
+    "Neuquén",
+    "Mendoza"
+   ],
+   "marcas": [
+    [
+     -71.53,
+     -32.78
+    ],
+    [
+     -73.1,
+     -36.74
     ]
    ]
   },
