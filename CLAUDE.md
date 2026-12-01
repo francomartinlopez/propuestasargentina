@@ -65,3 +65,12 @@ Hace todo en orden: `armar_normas.py` → `pdf_normas.cjs` → `compendio.py` �
 4. `bash herramientas/armar.sh` hasta «Todo en orden».
 5. Commit con un mensaje claro y push de la rama; abrir o actualizar el pull request contra `main` con la lista de cambios (propuesta, qué cambió, fuente) y las preguntas para Franco. Netlify agrega el enlace de vista previa al pull request.
 6. Si no hubo nada que cambiar, no abrir pull request.
+
+### Seguimiento pendiente (revisar cada semana y borrar lo que se resuelva)
+
+- **Número de ley de la reforma de la Carta Orgánica del BCRA** (sancionada el 26/11/2026): cuando se promulgue, poner el número en lugar de «Ley N° [—]» en N001 y N002, y en las propuestas 1 y 8; revisar N001 artículo por artículo contra el texto publicado en el Boletín Oficial.
+- **Número de ley de prevención de la ludopatía** (sancionada el 26/11/2026): ídem en N304, N305 y N306 (y propuesta 81); revisar N304 contra el texto publicado. Seguir el proyecto correctivo que el Senado giró a Diputados el mismo día.
+- **Súper RIGI** (en extraordinarias, sesiones previstas del 14 al 18/12/2026): si se sanciona, redactar sobre el texto final el capítulo que lo integra a la reforma del RIGI (propuesta 21 y sus normas) y actualizar la propuesta 22.
+- **Reforma electoral** (aprobada por el Senado el 26/11/2026; Diputados la trata desde el 2/12): si se sanciona, actualizar la propuesta 96 (suspensión de las PASO para 2027) y la 97 y N450 (ficha limpia: si la ley la incluye, N450 no se envía y la regla se lleva a las provincias).
+- **Salida al Pacífico por Chile** (propuesta 38, N451): buscar fuentes oficiales (Ministerio de Energía de Chile, Secretaría de Energía, Boletín Oficial) sobre el Oleoducto Trasandino, un segundo ducto, una planta de licuefacción en Chile y el tratado de energía, y reemplazar las fuentes de prensa marcadas con ⚠.
+- **Jubilación mínima** (propuesta 75): actualizar cuando el INDEC publique la canasta de noviembre (haber mínimo de diciembre: $453.796,70, Res. ANSES 327/2026).

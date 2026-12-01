@@ -1,5 +1,5 @@
 {
- "_ayuda": "Datos del mapa «Red de energía» (propuesta 35). Cada obra tiene grupo (electricidad, internacional, represa, gas), estado (funciona, en_marcha, planificada, frenada, evaluar), textos de la ficha, provincias (prov, para el filtro del sitio) y su dibujo: «lineas» (listas de [longitud, latitud]) y/o «marcas» (puntos [longitud, latitud]). Ubicaciones aproximadas. Lo arma herramientas/mapas.py energia.",
+ "_ayuda": "Datos del mapa «Red de energía» (propuesta 35). Cada obra tiene grupo (electricidad, internacional, represa, gas; un oleoducto va en gas con \"fluido\": \"petroleo\"), estado (funciona, en_marcha, planificada, frenada, evaluar), textos de la ficha, provincias (prov, para el filtro del sitio) y su dibujo: «lineas» (listas de [longitud, latitud]) y/o «marcas» (puntos [longitud, latitud]). Ubicaciones aproximadas. Lo arma herramientas/mapas.py energia.",
  "proyeccion": {
   "x": [
    15.7499,
@@ -1486,6 +1486,45 @@
      [
       -73.08,
       -36.78
+     ]
+    ]
+   ],
+   "fluido": "petroleo"
+  },
+  {
+   "id": "otasa2",
+   "grupo": "gas",
+   "fluido": "petroleo",
+   "estado": "evaluar",
+   "nombre": "Chile: segundo oleoducto trasandino",
+   "dato": "Duplicaría la capacidad hacia el Pacífico ⚠",
+   "hoy": "Se discute en la industria; no hay proyecto presentado ⚠.",
+   "prop": "Se estudia con Chile dentro del tratado de integración energética (propuesta 38).",
+   "fuente": "⚠ iProfesional (diciembre de 2025)",
+   "prov": [
+    "Neuquén"
+   ],
+   "lineas": [
+    [
+     [
+      -69.2,
+      -37.5
+     ],
+     [
+      -70.4,
+      -37.6
+     ],
+     [
+      -71.3,
+      -37.45
+     ],
+     [
+      -72.4,
+      -37.1
+     ],
+     [
+      -73.1,
+      -36.92
      ]
     ]
    ]
