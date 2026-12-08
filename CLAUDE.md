@@ -68,9 +68,15 @@ Hace todo en orden: `armar_normas.py` → `pdf_normas.cjs` → `compendio.py` �
 
 ### Seguimiento pendiente (revisar cada semana y borrar lo que se resuelva)
 
-- **Número de ley de la reforma de la Carta Orgánica del BCRA** (sancionada el 26/11/2026): cuando se promulgue, poner el número en lugar de «Ley N° [—]» en N001 y N002, y en las propuestas 1 y 8; revisar N001 artículo por artículo contra el texto publicado en el Boletín Oficial.
+- **Número de ley de la reforma de la Carta Orgánica del BCRA** (sancionada el 26/11/2026; acto de promulgación anunciado para el 9/12/2026): cuando se promulgue, poner el número en lugar de «Ley N° [—]» en N001 y N002, y en las propuestas 1 y 8; revisar N001 artículo por artículo contra el texto publicado en el Boletín Oficial.
 - **Número de ley de prevención de la ludopatía** (sancionada el 26/11/2026): ídem en N304, N305 y N306 (y propuesta 81); revisar N304 contra el texto publicado. Seguir el proyecto correctivo que el Senado giró a Diputados el mismo día.
-- **Súper RIGI** (en extraordinarias, sesiones previstas del 14 al 18/12/2026): si se sanciona, redactar sobre el texto final el capítulo que lo integra a la reforma del RIGI (propuesta 21 y sus normas) y actualizar la propuesta 22.
-- **Reforma electoral** (aprobada por el Senado el 26/11/2026; Diputados la trata desde el 2/12): si se sanciona, actualizar la propuesta 96 (suspensión de las PASO para 2027) y la 97 y N450 (ficha limpia: si la ley la incluye, N450 no se envía y la regla se lleva a las provincias).
+- **Súper RIGI** (en extraordinarias por el Decreto 1433/2026; el Senado prevé votarlo el 17/12/2026 y, con cambios, vuelve a Diputados hacia el 22/12): si se sanciona, redactar sobre el texto final el capítulo que lo integra a la reforma del RIGI (propuesta 21 y sus normas) y actualizar la propuesta 22.
+- **Reforma electoral** (aprobada por el Senado el 26/11/2026; dictamen de Diputados del 2/12 sin cambios; sesión prevista para el 15 o 16/12): si se sanciona, actualizar la propuesta 96 (suspensión de las PASO para 2027) y la 97 y N450 (ficha limpia: si la ley la incluye, N450 no se envía y la regla se lleva a las provincias).
 - **Salida al Pacífico por Chile** (propuesta 38, N451): buscar fuentes oficiales (Ministerio de Energía de Chile, Secretaría de Energía, Boletín Oficial) sobre el Oleoducto Trasandino, un segundo ducto, una planta de licuefacción en Chile y el tratado de energía, y reemplazar las fuentes de prensa marcadas con ⚠.
 - **Jubilación mínima** (propuesta 75): actualizar cuando el INDEC publique la canasta de noviembre (haber mínimo de diciembre: $453.796,70, Res. ANSES 327/2026).
+- **Régimen de Incentivo para Inversiones Relevantes (RIIR)** (media sanción del Senado del 29/10/2026; en extraordinarias por el Decreto 1442/2026): si se sanciona, revisar la propuesta 21, que hoy coordina el RIGI solo con el RIMI.
+- **RIGI, proyecto 32** (GeoPark, Loma Jarillosa Este y Puesto Silva Oeste, US$ 1.068 M, aprobado por el Comité Evaluador el 1/12/2026): sumarlo a la propuesta 21 cuando la resolución salga en el Boletín Oficial. Los montos se cargan por inversión total, no por activos computables.
+- **Belgrano Cargas** (propuestas 28 y 44): apertura de ofertas el 21/12/2026 (Res. 1914/2026).
+- **AySA** (propuestas 36 y 43): firma del contrato prevista para el 17/12/2026; buscar la resolución que fijó la fecha y reemplazar la fuente de prensa.
+- **Sea Lion** (propuesta 89): constitución del tribunal arbitral del Anexo VII, esperada entre fines de 2026 y enero de 2027.
+- **Empleo registrado (SIPA) de agosto** (propuestas 13, 20, 27, 28, 47, 51 y 52, hoy con datos de junio o julio): el informe está publicado en argentina.gob.ar/trabajo/estadisticas, pero el 8/12 no se pudo abrir.
